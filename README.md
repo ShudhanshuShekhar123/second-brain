@@ -4,7 +4,8 @@ A full-stack **Retrieval-Augmented Generation (RAG)** web application that acts 
 
 ## 📸 Preview
 <p align="center">
-  <img width="100%" alt="Second Brain App Screenshot" src="[https://github.com/user-attachments/assets/b5f4d312-d2b0-4e79-9e36-875c1d961946](https://github.com/user-attachments/assets/b5f4d312-d2b0-4e79-9e36-875c1d961946)" />
+<img width="1912" height="906" alt="Screenshot 2026-12-27 122929" src="https://github.com/user-attachments/assets/205a77c6-b47f-4dde-8be0-ca764fea1bbe" />
+
 </p>
 
 ---
