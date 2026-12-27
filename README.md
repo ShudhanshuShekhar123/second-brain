@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot (881)" src="https://github.com/user-attachments/assets/a07d519d-0387-494e-b0af-0fb6903aa615" />
 # Second Brain 🧠
 
 A full-stack **Retrieval-Augmented Generation (RAG)** web application that acts as your personal knowledge base. Upload PDF documents, index them using vector embeddings in **MongoDB Atlas Vector Search**, and ask natural-language questions to receive accurate, grounded answers with sidebar-mounted source citations.
